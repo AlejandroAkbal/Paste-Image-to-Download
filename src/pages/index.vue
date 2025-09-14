@@ -34,7 +34,7 @@ const { t } = useI18n()
 
   <div class="px-6">
     <p class="text-center">
-      Use the <code class="text-transparent bg-clip-text bg-gradient-to-br from-rose-400 to-fuchsia-600">CTRL+V</code>
+      Use the <code class="text-transparent bg-clip-text bg-gradient-to-br from-rose-400 to-fuchsia-600">CTRL+V or CMD + V</code>
       key combination to paste an image from your clipboard.
     </p>
   </div>
