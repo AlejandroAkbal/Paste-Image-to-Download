@@ -84,11 +84,10 @@ pnpm build
 pnpm preview
 ```
 
-Run type checking and unit tests:
+Run type checking:
 
 ```bash
 pnpm typecheck
-pnpm test:unit
 ```
 
 ## Known limits
